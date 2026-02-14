@@ -1,0 +1,18 @@
+{
+    "configurations": [
+        {
+            "name": "Linux",
+            "includePath": [
+                "${workspaceFolder}/protocol/include",
+                "${workspaceFolder}/server/include",
+                "${workspaceFolder}/client/include"
+            ],
+            "defines": [],
+            "compilerPath": "/usr/bin/gcc",
+            "cStandard": "gnu17",
+            "intelliSenseMode": "linux-gcc-x64",
+            "compileCommands": "build/compile_commands.json"
+        }
+    ],
+    "version": 4
+}
